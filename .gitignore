@@ -1,0 +1,20 @@
+# Ambiente virtual
+venv/
+env/
+
+# Arquivos Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configurações VSCode / PyCharm
+.vscode/
+.idea/
+
+# Arquivos temporários
+.DS_Store
+
+# Arquivos sensíveis
+*.xlsx
+*.xls
